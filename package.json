@@ -1,0 +1,10 @@
+{
+  "name": "nexa-solutions",
+  "version": "0.1.0",
+  "private": true,
+  "description": "NEXA Solutions corporate website: Vue 3 frontend and Express API",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {}
+}

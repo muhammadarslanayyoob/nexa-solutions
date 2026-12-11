@@ -1,0 +1,26 @@
+# Dependencies (rebuilt with `npm install`)
+node_modules/
+
+# Environment files: these hold secrets
+.env
+.env.*
+!.env.example
+
+# Local database files
+*.sqlite
+*.sqlite3
+*.db
+server/data/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Build output and test reports
+dist/
+coverage/
+
+# OS junk files
+Thumbs.db
+Desktop.ini
+.DS_Store
